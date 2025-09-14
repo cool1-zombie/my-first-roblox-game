@@ -1,0 +1,20 @@
+# Project place file
+/first-roblox-game.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+# Roblox Studio place files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# VS Code settings
+.vscode/
+
+# Rojo build outputs
+*.rbxm
+*.rbxlx
+out/
